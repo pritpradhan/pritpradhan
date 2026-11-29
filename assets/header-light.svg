@@ -1,0 +1,53 @@
+<svg width="860" height="190" viewBox="0 0 860 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="860" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#F3F4F6"/>
+    </linearGradient>
+    <linearGradient id="accent-light" x1="635" y1="95" x2="815" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="188" rx="10" fill="url(#bg-light)" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Left Editorial Block -->
+  <text x="44" y="48" fill="#2563EB" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">
+    ML SYSTEMS · EDGE AI · MULTILINGUAL NLU
+  </text>
+  <text x="44" y="96" fill="#111827" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600">
+    Prit Pradhan
+  </text>
+  <text x="44" y="126" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+    Low-latency edge inference, code-mixed speech, and agentic MCP systems.
+  </text>
+  <line x1="44" y1="145" x2="540" y2="145" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="44" y="166" fill="#6B7280" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    github.com/pritpradhan  ·  Systems &amp; Applied Machine Learning
+  </text>
+
+  <!-- Right Minimal Acoustic-to-Graph Motif -->
+  <g stroke="url(#accent-light)" stroke-linecap="round">
+    <line x1="640" y1="84" x2="640" y2="106" stroke-width="2.2"/>
+    <line x1="652" y1="68" x2="652" y2="122" stroke-width="2.2"/>
+    <line x1="664" y1="54" x2="664" y2="136" stroke-width="2.2"/>
+    <line x1="676" y1="74" x2="676" y2="116" stroke-width="2.2"/>
+    <line x1="688" y1="62" x2="688" y2="128" stroke-width="2.2"/>
+    <line x1="700" y1="80" x2="700" y2="110" stroke-width="2.2"/>
+  </g>
+
+  <g stroke="#D1D5DB" stroke-width="1.2" fill="none">
+    <path d="M 708 95 C 724 95, 730 62, 750 62"/>
+    <path d="M 708 95 L 750 95"/>
+    <path d="M 708 95 C 724 95, 730 128, 750 128"/>
+    <path d="M 758 62 L 802 95"/>
+    <path d="M 758 95 L 802 95"/>
+    <path d="M 758 128 L 802 95"/>
+  </g>
+
+  <circle cx="754" cy="62" r="4" fill="#FAF9F6" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="754" cy="95" r="4" fill="#FAF9F6" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="754" cy="128" r="4" fill="#FAF9F6" stroke="#2563EB" stroke-width="1.8"/>
+  <circle cx="806" cy="95" r="5.5" fill="#2563EB"/>
+</svg>
