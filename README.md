@@ -6,7 +6,7 @@
 
 <br />
 
-**Software Development Engineer (AI & Systems) | M.Tech Data Science**
+
 
 Engineering reliable, low-latency AI architectures and scalable systems designed to run efficiently on local and resource-constrained environments. Focused on bridging the gap between heavy deep learning models and practical, production-grade deployment without cloud API bottlenecks.
 
