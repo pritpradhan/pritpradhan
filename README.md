@@ -14,17 +14,13 @@ I design and benchmark practical machine learning systems at the intersection of
 
 ### Selected Systems
 
-| System | Architecture & Findings | Stack |
-| :--- | :--- | :--- |
-| **[Dravidian Voice-to-MCP Ordering](https://github.com/pritpradhan/Voice_based_food_odering_system)** | Hybrid edge-cloud voice pipeline for code-mixed Kannada, Tamil, Malayalam, and English. Local Whisper + 4-bit QLoRA Llama-3-8B extracts strict JSON intents routed to a FastMCP backend, reducing NLU latency from **1.6–6.8s** (cloud) to **0.5–2.0s** (edge GPU). | `Llama 3` · `Unsloth` · `Whisper` · `FastMCP` · `GGUF` |
+Software Development Engineer (AI & Systems) | M.Tech Data Science
 
----
+Engineering reliable, low-latency AI architectures and scalable systems designed to run efficiently on local and resource-constrained environments. Focused on bridging the gap between heavy deep learning models and practical, production-grade deployment without cloud API bottlenecks.
 
-### Research & Engineering Focus
+Interests & Focus Areas: Real-Time Computer Vision, Self-Hosted Multi-Agent Orchestration, Open-Source LLM Optimization, Bayesian Uncertainty Quantification, and Low-Latency System Design.
 
-* **Efficient Fine-Tuning & Quantization** — QLoRA adapters, 4-bit inference, and `Q4_K_M` GGUF compilation for edge deployment.
-* **Multilingual & Code-Mixed NLU** — Synthetic dataset generation and strict structured-output extraction for South Asian languages.
-* **Agentic Infrastructure** — Model Context Protocol (MCP) servers, local-first tool routing, and end-to-end latency benchmarking.
+Core Stack: C++, Python, PyTorch, SQL.
 
 ---
 
