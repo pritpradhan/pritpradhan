@@ -6,21 +6,19 @@
 
 <br />
 
-### Abstract
-
-I design and benchmark practical machine learning systems at the intersection of **on-device LLM inference**, **code-mixed speech NLU**, and **tool-using agents (MCP)**. My work focuses on replacing high-latency cloud pipelines with small, quantized, fine-tuned models that run reliably under strict latency and JSON schema constraints.
-
----
-
-### Selected Systems
-
-Software Development Engineer (AI & Systems) | M.Tech Data Science
+**Software Development Engineer (AI & Systems) | M.Tech Data Science**
 
 Engineering reliable, low-latency AI architectures and scalable systems designed to run efficiently on local and resource-constrained environments. Focused on bridging the gap between heavy deep learning models and practical, production-grade deployment without cloud API bottlenecks.
 
-Interests & Focus Areas: Real-Time Computer Vision, Self-Hosted Multi-Agent Orchestration, Open-Source LLM Optimization, Bayesian Uncertainty Quantification, and Low-Latency System Design.
+### Focus Areas
+* **Real-Time Computer Vision**
+* **Self-Hosted Multi-Agent Orchestration**
+* **Open-Source LLM Optimization**
+* **Bayesian Uncertainty Quantification**
+* **Low-Latency System Design**
 
-Core Stack: C++, Python, PyTorch, SQL.
+### Core Stack
+`C++` • `Python` • `PyTorch` • `SQL`
 
 ---
 
